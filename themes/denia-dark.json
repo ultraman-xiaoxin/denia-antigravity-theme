@@ -1,0 +1,52 @@
+// 鸣潮 · 达妮娅 —— 深色（崩解形态）：虚空暗紫 + 泡泡糖粉，黑洞 / 暗核 / 虚质粒子点缀
+{
+  "id": "denia-dark",
+  "label": "Denia 达妮娅",
+  "mode": "dark",
+  "seeds": {
+    "background": "#160e1f",
+    "foreground": "#f6e6f1",
+    "primary": "#f58bc0",
+    "primaryForeground": "#2a0f22",
+    "codeForeground": "#d7a8ff",
+
+    "sidebar": "#100917",
+    "card": "#241830",
+    "homeGlow": "#b46cff5c",
+    "border": "#c9a2ff24",
+    "cardBorder": "#d7a8ff38",
+    "link": "#e7a6ff",
+    "success": "#7fdcae",
+    "warning": "#ffc677",
+    "error": "#ff7a95",
+
+    "sidebarStrong": "#0b0610",
+    "cardStrong": "#2e1f3c",
+    "borderStrong": "#f58bc05c",
+    "cardBorderStrong": "#d7a8ff70"
+  },
+  "syntax": {
+    "comment": "#9a7fa6",
+    "punctuation": "#b89bb5",
+    "property": "#b9b0ff",
+    "deleted": "#ff7a95",
+    "inserted": "#7fdcae",
+    "tag": "#f58bc0",
+    "constant": "#ffc28a",
+    "number": "#ffc28a",
+    "string": "#9ee6d3",
+    "attrName": "#d7a8ff",
+    "builtin": "#e7a6ff",
+    "operator": "#d9a6c6",
+    "variable": "#f6e6f1",
+    "attrValue": "#9ee6d3",
+    "keyword": "#f58bc0",
+    "function": "#c9a2ff",
+    "className": "#ffb3d9",
+    "regex": "#ff9ecf"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/denia.jpg", "rendering": "auto", "opacity": 0.88 },
+    "chat": { "src": "assets/bubbles-dark.svg", "rendering": "auto", "opacity": 1 }
+  }
+}

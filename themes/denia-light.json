@@ -1,0 +1,52 @@
+// 鸣潮 · 达妮娅 —— 浅色（演出形态）：取自立绘的 樱粉 → 薰衣草紫 → 天空蓝，金色六芒星 + 晶体星 + 彩虹泡泡
+{
+  "id": "denia-light",
+  "label": "Denia 达妮娅",
+  "mode": "light",
+  "seeds": {
+    "background": "#fdf4fa",
+    "foreground": "#3d2340",
+    "primary": "#c2307a",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9b3fb5",
+
+    "sidebar": "#f7e7f4",
+    "card": "#fffafd",
+    "homeGlow": "#e7b4ee99",
+    "border": "#d98ab53d",
+    "cardBorder": "#c98ad05c",
+    "link": "#2a74ad",
+    "success": "#2f8a5f",
+    "warning": "#b86a10",
+    "error": "#d02a4a",
+
+    "sidebarStrong": "#f1d9ec",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#b8608f80",
+    "cardBorderStrong": "#a5509a99"
+  },
+  "syntax": {
+    "comment": "#a07a98",
+    "punctuation": "#8a6a85",
+    "property": "#6b55c4",
+    "deleted": "#d02a4a",
+    "inserted": "#2f8a5f",
+    "tag": "#c2307a",
+    "constant": "#b8661a",
+    "number": "#b8661a",
+    "string": "#2a7a9e",
+    "attrName": "#8a4fc0",
+    "builtin": "#a63aa8",
+    "operator": "#8a5a80",
+    "variable": "#5a3a6a",
+    "attrValue": "#2a7a9e",
+    "keyword": "#c2307a",
+    "function": "#7b4ad1",
+    "className": "#b5468f",
+    "regex": "#c2307a"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/denia.jpg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/bubbles-light.svg", "rendering": "auto", "opacity": 1 }
+  }
+}
